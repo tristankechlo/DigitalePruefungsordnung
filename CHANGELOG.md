@@ -1,5 +1,9 @@
 # Changelog
 
+## Version 1.4.1 - 2026-12-06
+
+- Alle Abhängigkeiten auf die aktuellsten Versionen aktualisiert
+
 ## Version 1.4.0 - 2026-09-08
 
 - doppelte Einträge bei den Prüferberechtigungen werden rausgefiltert
